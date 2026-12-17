@@ -234,12 +234,12 @@ def draw():
     circle(398, 548, 16, ORANGE)
     circle(626, 548, 16, ORANGE)
 
-    # --- Mouth grille. ---
+    # Mouth grille.
     for i in range(5):
         x = 452 + i * 30
         rounded_rect(x, 532, x + 14, 580, 7, TEAL)
 
-    # --- Forehead badge: tiny crescent in a disc. ---
+    # Forehead badge: tiny crescent in a disc.
     circle(512, 316, 30, ORANGE)
     circle(512, 316, 21, NAVY)
     circle(518, 310, 16, AMBER)
